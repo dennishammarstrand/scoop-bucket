@@ -1,19 +1,19 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dennishammarstrand/lgtm/releases/download/v0.5.0/lgtm_0.5.0_windows_amd64.zip",
+            "url": "https://github.com/dennishammarstrand/lgtm/releases/download/v0.6.0/lgtm_0.6.0_windows_amd64.zip",
             "bin": [
                 "lgtm.exe"
             ],
-            "hash": "08836ff648aee7c5e4be72de78869d3c29899277eb00560effb89f4a489f6929"
+            "hash": "8170064ea2c8d81d8d88e5ba4615dbac7f4c388b91facdc68f0787c001412c76"
         },
         "arm64": {
-            "url": "https://github.com/dennishammarstrand/lgtm/releases/download/v0.5.0/lgtm_0.5.0_windows_arm64.zip",
+            "url": "https://github.com/dennishammarstrand/lgtm/releases/download/v0.6.0/lgtm_0.6.0_windows_arm64.zip",
             "bin": [
                 "lgtm.exe"
             ],
-            "hash": "54a478faa22e17b2a587bc571beed66c8dee5a93cf64b1a86ade046daf220c21"
+            "hash": "46891532f649116f5efa863ee706c2db98ab0df849f09963f1fc549800a2996b"
         }
     },
     "homepage": "https://github.com/dennishammarstrand/lgtm",
